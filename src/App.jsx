@@ -1,11 +1,18 @@
 // App.jsx
 import React from "react";
-import ClickCounter from "./components/ClickCounter";
+import TaskList from "./components/TaskList";
 
 const App = () => {
+  const tasks = [
+    "Learn React Basics",
+    "Build a To-Do App",
+    "Read a React Tutorial",
+    "Practice JSX and Props",
+  ];
+
   return (
     <div>
-      <ClickCounter />
+      <TaskList tasks={tasks} />
     </div>
   );
 };
